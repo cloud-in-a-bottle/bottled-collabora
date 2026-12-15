@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1.4
+# syntax=docker/dockerfile:1.29
 #
 # Collabora Online (CODE) backend with a built-in file manager UI for OpenHost.
 #
