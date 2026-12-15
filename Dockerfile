@@ -22,7 +22,7 @@
 # ----------------------------------------------------------------------
 # Stage 1: Python runtime + app.  Pinned by tag and multi-arch index digest.
 # ----------------------------------------------------------------------
-FROM ghcr.io/astral-sh/uv:0.13.4-trixie-slim@sha256:2d5298090a57b670458ccae215742352f753f3d583db23f3cd35081d26859ada AS python
+FROM ghcr.io/astral-sh/uv:0.13.13-trixie-slim@sha256:30ec12669a921f9bc865bac187cd8fe402d9ef79f88a9d1c2caec8ab41af1705 AS python
 
 ENV UV_PYTHON_INSTALL_DIR=/opt/python \
     UV_PYTHON_PREFERENCE=only-managed \
