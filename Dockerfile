@@ -53,7 +53,7 @@ RUN ln -s /opt/collabora-blank-templates /opt/openhost-app/blank_templates \
 # Stage 2: the upstream image, unchanged, plus our files.
 # Pinned by tag and multi-arch index digest; bump both together.
 # ----------------------------------------------------------------------
-FROM docker.io/collabora/code:26.04.5.2.1@sha256:c7415b963e32eb0986a562583f154d36d3d7a461e1ddfb660a95e87094328acb
+FROM docker.io/collabora/code:26.04.6.2.1@sha256:a2f5d4e88addd46033d8440f7a13b82f7e6fe444bf8c6b5a3eadc789f0b5342b
 
 # Same paths as in the build stage: the venv's interpreter is a symlink
 # into /opt/python.

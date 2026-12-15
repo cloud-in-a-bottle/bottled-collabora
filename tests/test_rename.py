@@ -131,5 +131,6 @@ def test_rename_from_the_editor_header(stack: OpenhostStack, page: Page) -> None
     assert not any(t >= first and (v == old_name or b == old_name) for t, v, b in seen), (
         f"the header went back to the old name {old_name!r} after the rename{details}"
     )
-    assert seen[-1][1] == "Renamed doc.odt", f"the header doesn't show the new name{details}"
+    # Since 26.04.6 the header shows the name without its extension; before, with it.
+    assert seen[-1][1] in ("Renamed doc", "Renamed doc.odt"), f"the header doesn't show the new name{details}"
     assert "Renamed doc.odt" in _file_names(stack), f"file list: {_file_names(stack)}{details}"
